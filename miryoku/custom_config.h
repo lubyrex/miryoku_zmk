@@ -9,21 +9,21 @@
 &kp Q,             &kp W,             &kp E,             &kp R,             &kp T,             &kp Y,             &kp U,             &kp I,             &kp O,             &kp P,             \
 U_MT_L(LGUI, A),   U_MT_L(LALT, S),   U_MT_CTRL_L(LCTRL, D), U_MT_SHIFT_L(LSHFT, F), &kp G,  &kp H,             U_MT_SHIFT_R(LSHFT, J), U_MT_CTRL_R(LCTRL, K), U_MT_R(LALT, L), U_MT_R(LGUI, SEMI), \
 U_LT(U_BUTTON, Z), U_MT_L(RALT, X),   &kp C,             &kp V,             &kp B,             &kp N,             &kp M,             &kp COMMA,         U_MT_R(RALT, DOT), U_LT(U_BUTTON, SLASH),\
-U_NP,              U_NP,              U_LT(U_MEDIA, ESC),U_LT(U_NAV, SPACE),U_LT(U_MOUSE, TAB),U_LT(U_SYM, BSPC), U_LT_NUM(U_NUM, RET), U_LT(U_FUN, DEL), U_NP,              U_NP
+U_NP,              U_NP,              U_LT(U_MEDIA, ESC),U_LT_NAV(U_NAV, SPACE),U_LT(U_MOUSE, TAB),U_LT(U_SYM, BSPC), U_LT_NUM(U_NUM, RET), U_LT(U_FUN, DEL), U_NP,              U_NP
 
 // MIRYOKU_ALTERNATIVES_BASE_COLEMAKDH
 #define MIRYOKU_LAYER_EXTRA  \
 &kp Q,             &kp W,             &kp F,             &kp P,             &kp B,             &kp J,             &kp L,             &kp U,             &kp Y,             &kp SQT,           \
 U_MT_L(LGUI, A),   U_MT_L(LALT, R),   U_MT_CTRL_L(LCTRL, S), U_MT_SHIFT_L(LSHFT, T), &kp G,  &kp M,             U_MT_SHIFT_R(LSHFT, N), U_MT_CTRL_R(LCTRL, E), U_MT_R(LALT, I), U_MT_R(LGUI, O), \
 U_LT(U_BUTTON, Z), U_MT_L(RALT, X),   &kp C,             &kp D,             &kp V,             &kp K,             &kp H,             &kp COMMA,         U_MT_R(RALT, DOT), U_LT(U_BUTTON, SLASH),\
-U_NP,              U_NP,              U_LT(U_MEDIA, ESC),U_LT(U_NAV, SPACE),U_LT(U_MOUSE, TAB),U_LT(U_SYM, BSPC), U_LT_NUM(U_NUM, RET), U_LT(U_FUN, DEL), U_NP,              U_NP
+U_NP,              U_NP,              U_LT(U_MEDIA, ESC),U_LT_NAV(U_NAV, SPACE),U_LT(U_MOUSE, TAB),U_LT(U_SYM, BSPC), U_LT_NUM(U_NUM, RET), U_LT(U_FUN, DEL), U_NP,              U_NP
 
 // MIRYOKU_ALTERNATIVES_TAP_QWERTY
 #define MIRYOKU_LAYER_TAP  \
 &kp Q,             &kp W,             &kp E,             &kp R,             &kp T,             &kp Y,             &kp U,             &kp I,             &kp O,             &kp P,             \
 &kp A,             &kp S,             &kp D,             &kp F,             &kp G,             &kp H,             &kp J,             &kp K,             &kp L,             &kp SEMI,          \
 &kp Z,             &kp X,             &kp C,             &kp V,             &kp B,             &kp N,             &kp M,             &kp COMMA,         &kp DOT,           &kp SLASH,         \
-U_NP,              U_NP,              U_LT(U_MEDIA, ESC),U_LT(U_NAV, SPACE),U_LT(U_MOUSE, TAB),U_LT(U_SYM, BSPC), U_LT_NUM(U_NUM, RET), U_LT(U_FUN, DEL), U_NP,              U_NP
+U_NP,              U_NP,              U_LT(U_MEDIA, ESC),U_LT_NAV(U_NAV, SPACE),U_LT(U_MOUSE, TAB),U_LT(U_SYM, BSPC), U_LT_NUM(U_NUM, RET), U_LT(U_FUN, DEL), U_NP,              U_NP
 
 //  MIRYOKU_ALTERNATIVES_NAV_VI
 #define MIRYOKU_LAYER_NAV \
